@@ -1,5 +1,5 @@
 /* FINAL29: hero video + founder + autoplay films */
-/* Bhaiya Ji Photobale — shared interactions */
+/* Story Tellers — shared interactions */
 (function () {
   'use strict';
 
@@ -130,7 +130,7 @@
       e.preventDefault();
       var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
       var lines = [
-        'Hello Bhaiya Ji Photobale! I want to enquire about wedding photography.',
+        'Hello Story Tellers! I want to enquire about wedding photography.',
         'Names: ' + v('fNames'),
         'Phone: ' + v('fPhone'),
         'Wedding date: ' + v('fDate'),
