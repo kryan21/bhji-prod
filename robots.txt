@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kryan21.github.io/bhji-prod/sitemap.xml
+Sitemap: https://bhaiya-ji-photobale.pages.dev/sitemap.xml
