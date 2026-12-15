@@ -487,7 +487,7 @@ footer ul a:hover{color:var(--gold-soft)}
 .foot-bottom a{color:var(--gold-soft)}
 .foot-bottom a:hover{text-decoration:underline}
 @media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr;padding:3rem 0 2rem;gap:1.9rem}}
-@media(max-width:540px){.foot-grid{grid-template-columns:1fr}.foot-bottom{justify-content:center;text-align:center;padding-bottom:5.2rem}}
+@media(max-width:540px){.foot-grid{grid-template-columns:1fr}.foot-bottom{flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;gap:.45rem;padding-right:0;padding-bottom:5.2rem}}
 
 /* ---------- whatsapp float ---------- */
 .wa-float{
