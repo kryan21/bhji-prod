@@ -1,4 +1,4 @@
-/* Story Tellers — shared interactions (V30, clean rewrite) */
+/* The Story Tellers — shared interactions (V30, clean rewrite) */
 (function () {
   'use strict';
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -199,7 +199,7 @@
       e.preventDefault();
       var v = function (id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; };
       var lines = [
-        'Hello Story Tellers! I want to enquire about wedding photography.',
+        'Hello The Story Tellers! I want to enquire about wedding photography.',
         'Names: ' + v('fNames'),
         'Phone: ' + v('fPhone'),
         'Wedding date: ' + v('fDate'),

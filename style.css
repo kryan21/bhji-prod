@@ -1,5 +1,5 @@
 /* ============================================================
-   STORY TELLERS — Wedding Photography & Films, Delhi
+   THE STORY TELLERS — Wedding Photography & Films, Delhi
    V30 renovation (14 Dec 2026): one clean system.
    Wine + cream + gold editorial. Rectangular frames with a
    fine offset keyline. Squared buttons. No arch frames.
@@ -138,6 +138,10 @@ section{scroll-margin-top:96px}
   font-family:var(--serif);font-size:1.42rem;font-weight:700;letter-spacing:.16em;
   text-transform:uppercase;color:var(--wine-3);white-space:nowrap;
 }
+.bthe{
+  font-family:var(--sans);font-size:.46em;font-weight:600;letter-spacing:.34em;
+  color:var(--gold);position:relative;top:-.62em;margin-right:.12em;
+}
 .bsub{
   display:flex;align-items:center;gap:.55rem;margin-top:.42rem;
   font-family:var(--sans);font-size:.6rem;font-weight:600;letter-spacing:.62em;
@@ -162,6 +166,7 @@ section{scroll-margin-top:96px}
 .header-dark::after{border-top-color:rgba(217,188,122,.4);border-bottom-color:transparent}
 .header-dark .bword{color:var(--cream);text-shadow:0 2px 14px rgba(45,10,18,.55)}
 .header-dark .bsub{color:var(--gold-soft)}
+.header-dark .bthe{color:var(--gold-soft)}
 .header-dark .nav a{color:#F8EFF0}
 .header-dark .nav a.active{color:var(--gold-soft)}
 .header-dark.scrolled{
@@ -173,6 +178,7 @@ section{scroll-margin-top:96px}
 .header-dark.scrolled::after{border-top-color:rgba(190,152,66,.65);border-bottom-color:rgba(110,31,48,.16)}
 .header-dark.scrolled .bword{color:var(--wine-3);text-shadow:none}
 .header-dark.scrolled .bsub{color:var(--gold)}
+.header-dark.scrolled .bthe{color:var(--gold)}
 .header-dark.scrolled .nav a{color:var(--ink)}
 .header-dark.scrolled .nav a.active{color:var(--wine-2)}
 
@@ -482,6 +488,7 @@ footer h4{color:var(--cream);margin-bottom:1rem;font-family:var(--sans);letter-s
 .foot-brand b{display:flex;flex-direction:column;align-items:stretch;line-height:1;font-weight:700}
 .foot-brand .bword{color:var(--cream);font-size:1.42rem}
 .foot-brand .bsub{color:var(--gold-soft)}
+.foot-brand .bthe{color:var(--gold-soft)}
 footer p{font-size:.9rem;max-width:340px}
 footer ul{list-style:none;display:flex;flex-direction:column;gap:.55rem;font-size:.92rem}
 footer ul a:hover{color:var(--gold-soft)}
